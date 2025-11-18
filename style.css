@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poiret One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+ 
+body{
+    z-index: -1000;
+    background-color: #f8f8f8;
+}
+
+header {
+    border-bottom: 0.01px solid black;
+    width: 100vw;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: 25vw;
+}
+.MVconjunto{
+    gap: 10px;
+}
+.SCconjunto{
+    gap: 10px;
+}
+
+.separar1 {
+    display: flex;
+    width: 67vw;
+    gap: 750px;
+}
+
+.separar2 {
+    display: flex;
+    width: 33vw;
+    justify-content: end;
+    padding: 20px;
+}
+
+.menu {
+    width: 44px;
+    height: 33px;
+    margin-left: 65px;
+}
+
+.nomePorsche {
+    width: 200px;
+    height: 13px;
+}
+
+.conjuntoHeader {
+    display: flex;
+    width: 200px;
+    height: 50px;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 50px;
+}
+
+.pessoaDiv {
+    background-color: rgb(224, 223, 223);
+    height: 35px;
+    width: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+
+}
+
+.pessoa {
+    width: 15px;
+    height: 15px;
+}
+
+.botaoLocalizar {
+    background-color: black;
+    height: 35px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    width: 150px;
+    gap: 15px;
+    padding: 10px;
+}
+
+.localizar {
+    height: 10px;
+    width: 10px;
+}
+
+.txtLocalizar {
+    color: white;
+    font-size: 12px;
+}
+
+main{
+    height: 75vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40vh;
+}
+
+.porscheImg{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -999;
+    width: 80vw;
+}
+.topMain{
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.MVconjunto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lArrow{
+    width: 30px;
+    height: 30px;
+}
+.modelView{
+    font-size: 25px;
+}
+.mainName{
+    font-size: 70px;
+}
+.SCconjunto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.saveConfig{
+    font-size: 25px;
+}
+.savingbtn{
+    width: 30px;
+    height: 30px;
+}
+.midMain{
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.Rimage{
+    height: 30px;   
+}
+.Limage{
+    height: 30px;
+}
+.R{
+    padding-left: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    height: 60px;
+    width: 80px;
+  
+    border-top-left-radius: 30px; 
+    border-bottom-left-radius: 30px;
+    box-shadow: -6px 3px 11px 0px #c7c7c7b0;
+}
+   
+.L{
+    padding-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    height: 60px;
+    width: 80px;
+   
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 6px 3px 11px 0px #c7c7c7b0;
+}
+footer{
+    display: flex;
+    
+    align-items: start;
+    justify-content: center;
+    width: 100vw;
+    height: 16vh;
+
+}
+
+.menuCompra{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    
+    width: 900px;
+    height: 100px;
+    margin-left: 20vw;
+}
+.icon{
+    width: 30px;
+}
+.indBuy{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+    border-radius: 45px;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  
+    height: 90px;
+    width: 100px;
+}
+
+.preco{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    height: 16vh;
+    width: 240px;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
+    margin-left: 3vw;
+    padding: 3.5%;
+}
+.denaro{
+    margin-left: -10%;
+}
+.valor{
+    font-size: 24px;
+    color: white;
+}
+.total{
+
+    color: rgb(141, 141, 141);
+}
